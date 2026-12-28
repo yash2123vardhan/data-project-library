@@ -9,6 +9,12 @@ that says what was found and what the limits are.
 |---|---|---|
 | [Data quality checker](data-engineering-lab/data-quality-checker) | Is this CSV safe to use? | Finds all nine kinds of fault planted in a sample file |
 | [A/B test toolkit](data-engineering-lab/a-b-test-toolkit) | Did the change really work? | Checking a test 10 times raises false alarms from 50 about 19
+## Linux and automation
+
+| Project | Question | What it shows |
+|---|---|---|
+| [Log analyzer](linux-automation-toolkit/log-analyzer) | What is going wrong on this server? | Finds a planted outage and a password-guessing attempt |
+
 ## How it works
 
 - Pick a folder, install its `requirements.txt`, and follow its README.
