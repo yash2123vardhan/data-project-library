@@ -8,7 +8,9 @@ that says what was found and what the limits are.
 | Project | Question | What it shows |
 |---|---|---|
 | [Data quality checker](data-engineering-lab/data-quality-checker) | Is this CSV safe to use? | Finds all nine kinds of fault planted in a sample file |
-| [A/B test toolkit](data-engineering-lab/a-b-test-toolkit) | Did the change really work? | Checking a test 10 times raises false alarms from 50 about 19
+| [A/B test toolkit](data-engineering-lab/a-b-test-toolkit) | Did the change really work? | Checking a test 10 times raises false alarms from 5% to about 19% |
+| [Query speed lab](data-engineering-lab/query-speed-lab) | How much do indexes help? | Over 1,000 times faster for one customer, but 1.3 times slower when 90% of rows are needed |
+
 ## Linux and automation
 
 | Project | Question | What it shows |
