@@ -1,0 +1,6 @@
+setup,insert_ms,insert_wal_mb,update_ms,update_wal_mb,hot_percent
+no extra index,129.5,15.5,71.0,13.4,100.0
+1 index,237.7,22.9,72.7,13.4,100.0
+3 indexes,524.1,37.9,76.0,13.4,100.0
+5 indexes,831.1,52.9,78.9,13.4,100.0
+"1 index, on the updated column",241.9,22.9,382.8,32.6,0.0

@@ -1,0 +1,3 @@
+index,scan,ms,pages,size_mb
+plain,bitmap,25.23,21226,67.403776
+covering,index only,3.81,9115,94.519296

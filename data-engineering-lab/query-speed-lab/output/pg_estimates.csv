@@ -1,0 +1,3 @@
+statistics,rows_expected,rows_real,join,ms
+default statistics,1151,60000,Nested Loop,255.5
+extended statistics,60000,60000,Hash Join,605.6
