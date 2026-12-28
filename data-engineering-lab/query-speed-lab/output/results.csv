@@ -1,0 +1,7 @@
+query,before_ms,after_ms,times_faster,plan_after
+Find one customer's orders,22.942,0.016,1402.92,SEARCH orders USING INDEX by_customer (customer_id=?)
+Newest 20 orders,37.84,0.015,2587.68,SCAN orders USING INDEX by_day
+"One customer, one month",22.1,0.003,7250.81,SEARCH orders USING INDEX by_customer (customer_id=? AND order_day>? AND order_day<?)
+Rare status (0.1% of rows),29.255,0.73,40.1,SEARCH orders USING INDEX by_status (status=?)
+Common status (90% of rows),49.551,64.702,0.77,SEARCH orders USING INDEX by_status (status=?)
+Total of everything,27.837,27.918,1.0,SCAN orders
