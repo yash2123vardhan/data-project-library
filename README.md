@@ -8,7 +8,7 @@ that says what was found and what the limits are.
 | Project | Question | What it shows |
 |---|---|---|
 | [Data quality checker](data-engineering-lab/data-quality-checker) | Is this CSV safe to use? | Finds all nine kinds of fault planted in a sample file |
-
+| [A/B test toolkit](data-engineering-lab/a-b-test-toolkit) | Did the change really work? | Checking a test 10 times raises false alarms from 50 about 19
 ## How it works
 
 - Pick a folder, install its `requirements.txt`, and follow its README.
