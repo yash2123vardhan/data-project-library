@@ -3,6 +3,8 @@
 Small, tested data projects. Each folder stands alone, with code, data or a script that gets it, a graph, tests and a guide
 that says what was found and what the limits are.
 
+See the [publishing schedule](SCHEDULE.md) for all 100 projects and their planned dates.
+
 ## Data engineering and SQL
 
 | Project | Question | What it shows |

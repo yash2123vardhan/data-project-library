@@ -1,0 +1,101 @@
+number,planned_date,project,question,area,folder
+1,2026-12-28,Data quality checker,Is this CSV safe to use?,Data engineering and SQL,data-engineering-lab/data-quality-checker
+2,2026-12-28,A/B test toolkit,Did the change really work?,Data engineering and SQL,data-engineering-lab/a-b-test-toolkit
+3,2026-12-28,Log analyzer,What is going wrong on this server?,Linux and automation,linux-automation-toolkit/log-analyzer
+4,2026-12-28,Query speed lab,How much do indexes help?,Data engineering and SQL,data-engineering-lab/query-speed-lab
+5,2027-01-18,Rent vs income by metro,Where does rent take more than 30% of income?,Housing and cities,housing-and-cities/rent-vs-income-by-metro
+6,2027-01-21,Hospital ratings explorer,What separates five-star hospitals from one-star?,Health,health-data-projects/hospital-ratings-explorer
+7,2027-01-25,Is my city getting hotter?,How have hot days changed since 1950?,Climate and disasters,climate-data-projects/is-my-city-getting-hotter
+8,2027-01-28,Who powers the US?,How has each state's power mix changed?,Energy,energy-data-projects/who-powers-the-us
+9,2027-02-01,Flight delay predictor,Which flights are most likely to be late?,Transport,transport-data-projects/flight-delay-predictor
+10,2027-02-04,What a dollar buys,How have grocery prices moved since 2000?,Money and markets,finance-data-projects/what-a-dollar-buys
+11,2027-02-08,Crop yield forecast,Can weather predict corn yield?,Food and farming,food-data-projects/crop-yield-forecast
+12,2027-02-11,NFL win probability,Who wins from this score and time?,Sports and entertainment,sports-and-media-analytics/nfl-win-probability
+13,2027-02-15,SQL interview pack,Can you solve 50 real questions?,Data engineering and SQL,data-engineering-lab/sql-interview-pack
+14,2027-02-18,50 Linux commands by task,How do I do everyday jobs in Linux?,Linux and automation,linux-automation-toolkit/50-linux-commands-by-task
+15,2027-02-22,Is it cheaper to rent or buy?,After how many years does buying win in each city?,Housing and cities,housing-and-cities/is-it-cheaper-to-rent-or-buy
+16,2027-02-25,Flu season tracker,How does this season compare with the last ten?,Health,health-data-projects/flu-season-tracker
+17,2027-03-01,Earthquake live map,What shook in the last 24 hours?,Climate and disasters,climate-data-projects/earthquake-live-map
+18,2027-03-04,Solar payback calculator,When does a home solar system pay off?,Energy,energy-data-projects/solar-payback-calculator
+19,2027-03-08,Best time to fly,Which hour and day has fewest delays?,Transport,transport-data-projects/best-time-to-fly
+20,2027-03-11,Company health check,Can five ratios flag a weak balance sheet?,Money and markets,finance-data-projects/company-health-check
+21,2027-03-15,Egg price story,What drove egg price spikes?,Food and farming,food-data-projects/egg-price-story
+22,2027-03-18,Moneyball today,Which teams get most wins per dollar?,Sports and entertainment,sports-and-media-analytics/moneyball-today
+23,2027-03-22,Retail star schema,How do you design a warehouse?,Data engineering and SQL,data-engineering-lab/retail-star-schema
+24,2027-03-25,Linux setup script,How do I set up a new machine in one go?,Linux and automation,linux-automation-toolkit/linux-setup-script
+25,2027-03-29,House price predictor,"How well can size, age and area predict a sale price?",Housing and cities,housing-and-cities/house-price-predictor
+26,2027-04-01,Food label checker,How much sugar and salt is in everyday foods?,Health,health-data-projects/food-label-checker
+27,2027-04-05,Billion-dollar storms,Which disasters cost states most?,Climate and disasters,climate-data-projects/billion-dollar-storms
+28,2027-04-08,Gas price tracker,How do pump prices follow crude oil?,Energy,energy-data-projects/gas-price-tracker
+29,2027-04-12,NYC taxi analysis,How did ride apps change taxi trips?,Transport,transport-data-projects/nyc-taxi-analysis
+30,2027-04-15,Recession signals,How well did the yield curve warn of recessions?,Money and markets,finance-data-projects/recession-signals
+31,2027-04-19,World hunger map,Where is hunger rising?,Food and farming,food-data-projects/world-hunger-map
+32,2027-04-22,Soccer shot quality,Which shots should have scored?,Sports and entertainment,sports-and-media-analytics/soccer-shot-quality
+33,2027-04-26,Mini ETL pipeline,How do you load data safely every day?,Data engineering and SQL,data-engineering-lab/mini-etl-pipeline
+34,2027-04-29,Backup tool,How do I back up and restore safely?,Linux and automation,linux-automation-toolkit/backup-tool
+35,2027-05-03,Building permits as an early signal,"Do permits lead house prices, and by how long?",Housing and cities,housing-and-cities/building-permits-as-an-early-signal
+36,2027-05-06,Drug side-effect reports,Which side effects are reported most for a drug?,Health,health-data-projects/drug-side-effect-reports
+37,2027-05-10,Wildfire season tracker,Is fire season getting longer?,Climate and disasters,climate-data-projects/wildfire-season-tracker
+38,2027-05-13,Electricity bill forecast,What will next month's bill be?,Energy,energy-data-projects/electricity-bill-forecast
+39,2027-05-17,Bike share demand,How many bikes will a station need tomorrow?,Transport,transport-data-projects/bike-share-demand
+40,2027-05-20,Consumer complaint finder,Which banks draw the most complaints per customer?,Money and markets,finance-data-projects/consumer-complaint-finder
+41,2027-05-24,Restaurant inspection explorer,Which violations are most common?,Food and farming,food-data-projects/restaurant-inspection-explorer
+42,2027-05-27,Formula 1 tire strategy,When is the best lap to pit?,Sports and entertainment,sports-and-media-analytics/formula-1-tire-strategy
+43,2027-05-31,System health monitor,Is this computer running out of room or memory?,Linux and automation,linux-automation-toolkit/system-health-monitor
+44,2027-06-03,What cities complain about,"Which 311 complaints are rising, and where?",Housing and cities,housing-and-cities/what-cities-complain-about
+45,2027-06-07,Drug shortage monitor,"Which medicines are short, and for how long?",Health,health-data-projects/drug-shortage-monitor
+46,2027-06-10,Drought watch,How much of each state is in drought now?,Climate and disasters,climate-data-projects/drought-watch
+47,2027-06-14,World clean energy race,Which countries are switching fastest?,Energy,energy-data-projects/world-clean-energy-race
+48,2027-06-17,Road deaths by cause,"What share involves speed, alcohol or phones?",Transport,transport-data-projects/road-deaths-by-cause
+49,2027-06-21,US debt clock with sources,How is federal debt and interest growing?,Money and markets,finance-data-projects/us-debt-clock-with-sources
+50,2027-06-24,Recipe nutrition calculator,What is in this recipe?,Food and farming,food-data-projects/recipe-nutrition-calculator
+51,2027-06-28,Home advantage,Is home advantage shrinking?,Sports and entertainment,sports-and-media-analytics/home-advantage
+52,2027-07-01,Customer cohort analysis,How many buyers come back?,Data engineering and SQL,data-engineering-lab/customer-cohort-analysis
+53,2027-07-08,Airbnb pressure on housing,Which neighborhoods have the most full-time listings?,Housing and cities,housing-and-cities/airbnb-pressure-on-housing
+54,2027-07-12,Life expectancy by county,How much does where you live matter?,Health,health-data-projects/life-expectancy-by-county
+55,2027-07-15,CO2 and temperature,How closely do they move together?,Climate and disasters,climate-data-projects/co2-and-temperature
+56,2027-07-19,Grid outage explorer,Which states lose power most often?,Energy,energy-data-projects/grid-outage-explorer
+57,2027-07-22,Car recall checker,Is my car model under recall?,Transport,transport-data-projects/car-recall-checker
+58,2027-07-26,Portfolio risk simulator,How bad could a bad year be?,Money and markets,finance-data-projects/portfolio-risk-simulator
+59,2027-07-29,Food recall tracker,What was recalled this week and why?,Food and farming,food-data-projects/food-recall-tracker
+60,2027-08-02,Movie recommender,What should I watch next?,Sports and entertainment,sports-and-media-analytics/movie-recommender
+61,2027-08-05,dbt starter project,How do teams manage SQL models?,Data engineering and SQL,data-engineering-lab/dbt-starter-project
+62,2027-08-09,File organizer,Can a messy folder sort itself?,Linux and automation,linux-automation-toolkit/file-organizer
+63,2027-08-12,"Moving in, moving out",Which states gain and lose people and income?,Housing and cities,housing-and-cities/moving-in-moving-out
+64,2027-08-16,Clinical trial tracker,Which diseases get the most new trials?,Health,health-data-projects/clinical-trial-tracker
+65,2027-08-19,Will it rain tomorrow?,"Can a simple model beat ""same as today""?",Climate and disasters,climate-data-projects/will-it-rain-tomorrow
+66,2027-08-23,Data center power demand,Is demand growing faster where data centers cluster?,Energy,energy-data-projects/data-center-power-demand
+67,2027-08-26,Transit recovery,Which cities got riders back after 2020?,Transport,transport-data-projects/transit-recovery
+68,2027-08-30,Card fraud detection,How do you catch rare fraud without false alarms?,Money and markets,finance-data-projects/card-fraud-detection
+69,2027-09-02,Farmland prices,Which states' farmland rose fastest?,Food and farming,food-data-projects/farmland-prices
+70,2027-09-06,What makes a hit film?,Do budget and genre predict ratings?,Sports and entertainment,sports-and-media-analytics/what-makes-a-hit-film
+71,2027-09-09,Duplicate photo finder,Which photos are copies?,Linux and automation,linux-automation-toolkit/duplicate-photo-finder
+72,2027-09-13,Home insurance and climate risk,Do high-risk counties lose value faster?,Housing and cities,housing-and-cities/home-insurance-and-climate-risk
+73,2027-09-16,Heart disease risk model,Can simple measurements flag risk fairly?,Health,health-data-projects/heart-disease-risk-model
+74,2027-09-20,River flood alert,Which rivers are above flood stage now?,Climate and disasters,climate-data-projects/river-flood-alert
+75,2027-09-23,Coal plant retirements,What replaced closed coal plants?,Energy,energy-data-projects/coal-plant-retirements
+76,2027-09-27,Planes and birds,When and where do bird strikes happen?,Transport,transport-data-projects/planes-and-birds
+77,2027-09-30,Currency tracker,Which currencies moved most this month?,Money and markets,finance-data-projects/currency-tracker
+78,2027-10-04,Food deserts,How many people live far from a grocery store?,Food and farming,food-data-projects/food-deserts
+79,2027-10-07,Olympic medals per person,Who really leads the medal table?,Sports and entertainment,sports-and-media-analytics/olympic-medals-per-person
+80,2027-10-11,Streaming simulator,How do live event systems work?,Data engineering and SQL,data-engineering-lab/streaming-simulator
+81,2027-10-14,Website uptime checker,Did my site go down?,Linux and automation,linux-automation-toolkit/website-uptime-checker
+82,2027-10-18,15-minute neighborhood score,What can people reach on foot from each block?,Housing and cities,housing-and-cities/15-minute-neighborhood-score
+83,2027-10-21,Sleep and health survey,"How does sleep differ by age, work and income?",Health,health-data-projects/sleep-and-health-survey
+84,2027-10-25,Arctic sea ice,How fast is September ice shrinking?,Climate and disasters,climate-data-projects/arctic-sea-ice
+85,2027-10-28,Battery storage boom,Where are grid batteries being built?,Energy,energy-data-projects/battery-storage-boom
+86,2027-11-01,Shipping route optimizer,What is the shortest delivery route for 50 stops?,Transport,transport-data-projects/shipping-route-optimizer
+87,2027-11-04,Small business survival,How many new firms last five years?,Money and markets,finance-data-projects/small-business-survival
+88,2027-11-08,Coffee from farm to cup,How do bean prices reach the shelf?,Food and farming,food-data-projects/coffee-from-farm-to-cup
+89,2027-11-11,Trending on Wikipedia,What is the world reading today?,Sports and entertainment,sports-and-media-analytics/trending-on-wikipedia
+90,2027-11-15,"CSV, Parquet or SQLite?",Which format is fastest and smallest?,Data engineering and SQL,data-engineering-lab/csv-parquet-or-sqlite
+91,2027-11-18,Docker for beginners,How do I package an app?,Linux and automation,linux-automation-toolkit/docker-for-beginners
+92,2027-11-22,Eviction trends,Where are eviction filings rising?,Housing and cities,housing-and-cities/eviction-trends
+93,2027-11-29,Air quality and asthma,Do counties with worse air have more asthma?,Health,health-data-projects/air-quality-and-asthma
+94,2027-12-02,Heat and power demand,How much more electricity does one hot degree need?,Climate and disasters,climate-data-projects/heat-and-power-demand
+95,2027-12-06,Home energy use predictor,What drives a home's energy use?,Energy,energy-data-projects/home-energy-use-predictor
+96,2027-12-09,Commute time map,Who has the longest commutes?,Transport,transport-data-projects/commute-time-map
+97,2027-12-13,Personal budget analyzer,Where does the money go each month?,Money and markets,finance-data-projects/personal-budget-analyzer
+98,2027-12-16,Food waste estimate,How much food does a household waste?,Food and farming,food-data-projects/food-waste-estimate
+99,2027-12-20,Chess openings,Which openings work at each skill level?,Sports and entertainment,sports-and-media-analytics/chess-openings
+100,2027-12-27,Home lab guide,How do I run my own Linux server?,Linux and automation,linux-automation-toolkit/home-lab-guide
