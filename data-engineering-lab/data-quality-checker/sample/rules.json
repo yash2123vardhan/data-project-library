@@ -1,5 +1,0 @@
-{
-  "order_id": {"unique": true},
-  "amount": {"min": 0, "max": 1000},
-  "status": {"allowed": ["paid", "shipped", "returned"]}
-}

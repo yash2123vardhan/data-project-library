@@ -1,0 +1,8 @@
+status       rows  allowed  check
+FAIL            1        0  distance: below 50, first at line 275947 (17)
+FAIL            2        0  (rule): average speed is 60 to 650 mph, first at line 216449
+warn            4        0  tailnum: wrong format, first at line 120318 (D942DN)
+warn        7,602        0  dest: not found in airports.csv, first at line 5 (BQN)
+warn       50,094        0  tailnum: not found in planes.csv, first at line 11 (N3ALAA)
+warn           10        0  (file): odd number of rows for the day (2013-11-28: 634 against 983; 2013-11-29: 661 against 980; 2013-07-04: 737 against 983)
+warn           40        0  dep_time: odd share of blanks for the day (2013-02-09: 57% against 0%; 2013-02-08: 51% against 1%; 2013-12-14: 18% against 0%)

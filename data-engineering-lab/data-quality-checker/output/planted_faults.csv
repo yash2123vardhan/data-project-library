@@ -1,0 +1,12 @@
+fault,drafted,by_hand
+Text in a number column,1.0,1.0
+Required value lost,1.0,1.0
+Code that does not exist,1.0,1.0
+"Distance in km, not miles",0.0,1.0
+"Air time in hours, not minutes",0.0,1.0
+Arrival and departure swapped,0.0,1.0
+Delay off by 15 minutes,0.0,1.0
+Row sent twice,0.0,1.0
+Wrong but real airline,0.0,0.0
+Air time 10% too high,0.0,0.0
+real rows set aside (count),1,2

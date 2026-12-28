@@ -1,0 +1,36 @@
+{
+  "key": ["time_hour", "carrier", "flight", "origin"],
+  "columns": {
+    "month": {"type": "integer", "max_missing": 0, "min": 1, "max": 12},
+    "day": {"type": "integer", "max_missing": 0, "min": 1, "max": 31},
+    "dep_time": {"type": "integer", "max_missing": 0.05, "min": 1, "max": 2400},
+    "sched_dep_time": {"type": "integer", "max_missing": 0, "min": 0, "max": 2400},
+    "dep_delay": {"type": "integer", "max_missing": 0.05, "min": -120, "max": 1440},
+    "arr_time": {"type": "integer", "max_missing": 0.05, "min": 1, "max": 2400},
+    "sched_arr_time": {"type": "integer", "max_missing": 0, "min": 0, "max": 2400},
+    "arr_delay": {"type": "integer", "max_missing": 0.05, "min": -180, "max": 1440},
+    "carrier": {"max_missing": 0, "pattern": "[0-9A-Z]{2}"},
+    "flight": {"type": "integer", "max_missing": 0, "min": 1, "max": 9999},
+    "tailnum": {"max_missing": 0.02, "pattern": "N[0-9A-Z]{2,5}", "severity": "warn"},
+    "origin": {"max_missing": 0, "allowed": ["EWR", "JFK", "LGA"]},
+    "dest": {"max_missing": 0, "pattern": "[A-Z]{3}"},
+    "air_time": {"type": "integer", "max_missing": 0.05, "min": 15, "max": 1200},
+    "distance": {"type": "integer", "max_missing": 0, "min": 50, "max": 6000},
+    "time_hour": {"type": "timestamp", "max_missing": 0, "min": "2013-01-01", "max": "2014-01-01 06:00:00"}
+  },
+  "references": [
+    {"column": "carrier", "file": "airlines.csv", "to": "carrier"},
+    {"column": "dest", "file": "airports.csv", "to": "faa", "severity": "warn"},
+    {"column": "tailnum", "file": "planes.csv", "to": "tailnum", "severity": "warn"}
+  ],
+  "rules": [
+    {"name": "departure delay = actual - scheduled",
+     "sql": "(dep_time // 100 * 60 + dep_time % 100 - sched_dep_time // 100 * 60 - sched_dep_time % 100 - dep_delay) % 1440 = 0"},
+    {"name": "arrival delay = actual - scheduled",
+     "sql": "(arr_time // 100 * 60 + arr_time % 100 - sched_arr_time // 100 * 60 - sched_arr_time % 100 - arr_delay) % 1440 = 0"},
+    {"name": "average speed is 60 to 650 mph", "sql": "distance / air_time * 60 BETWEEN 60 AND 650"},
+    {"name": "distance matches the route", "sql": "abs(distance - median(distance) OVER (PARTITION BY origin, dest)) <= 0.02 * distance"},
+    {"name": "a flight that never left has no arrival", "sql": "dep_time IS NOT NULL OR (arr_time IS NULL AND air_time IS NULL)"}
+  ],
+  "daily": {"date": "make_date(2013, month, day)", "blanks": ["dep_time"], "limit": 6}
+}

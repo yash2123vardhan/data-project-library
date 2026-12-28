@@ -1,0 +1,11 @@
+{
+  "key": ["order_id"],
+  "columns": {
+    "order_id": {"type": "integer", "max_missing": 0},
+    "order_date": {"type": "date", "max_missing": 0, "min": "2026-01-01", "max": "2026-12-31"},
+    "city": {"max_missing": 0.01},
+    "amount": {"type": "number", "max_missing": 0, "min": 0, "max": 1000},
+    "status": {"allowed": ["paid", "shipped", "returned"]},
+    "currency": {"allowed": ["USD"], "max_missing": 0}
+  }
+}
