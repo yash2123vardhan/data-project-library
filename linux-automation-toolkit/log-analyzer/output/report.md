@@ -1,21 +1,19 @@
 # Log report
 
-13,900 requests from 251 addresses. 1 lines could not be read.
+18,160 requests, 2026-12-01 00:06 to 2026-12-01 23:55 UTC. 1 lines could not be read.
 
-## Hours with many server errors
+**99.648% answered without a server error; the target is 99.900%.** This log used 3.5x the errors that the target allows for its traffic.
 
-- 2026-12-01 18:00: 402 errors, 39% of requests, mostly `/cart`
+## Error alerts
 
-## Slowest pages
+- **Page** at 2026-12-01 18:08, until 2026-12-01 19:06: 60 errors, `/cart` 100%
 
-| Page | Requests | Typical | 95% are faster than |
-|---|---:|---:|---:|
-| `/api/search` | 1,833 | 0.90s | 1.26s |
-| `/cart` | 1,583 | 0.11s | 0.17s |
-| `/login` | 3,266 | 0.07s | 0.15s |
-| `/products` | 3,032 | 0.09s | 0.13s |
-| `/` | 3,578 | 0.04s | 0.06s |
+## Pages slower than their own usual
 
-## Unusually busy addresses
+- `/api/search` at 2026-12-01 10:00: slowest 5% took over 3.73s, usually 1.28s
+- `/api/search` at 2026-12-01 11:00: slowest 5% took over 3.73s, usually 1.28s
 
-- 198.51.100.23: 1,500 requests, 100% refused. Looks like password guessing
+## Bursts of refused requests
+
+- 2026-12-01 03:00 to 2026-12-01 03:30: 1,500 refused, from 1 addresses (one address, 198.51.100.23)
+- 2026-12-01 21:00 to 2026-12-01 21:30: 603 refused, from 203 addresses (many addresses, none with more than 3)

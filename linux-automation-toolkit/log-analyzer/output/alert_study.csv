@@ -1,0 +1,41 @@
+site,rule,incident,caught,minutes_to_alert,false_alarms_per_month
+busy,Hourly: 5% and 10 errors,none,,,0.0
+busy,5 minutes above 1%,none,,,0.0
+busy,Error budget (page),none,,,0.0
+busy,Error budget (page or ticket),none,,,0.01
+busy,Hourly: 5% and 10 errors,"Full outage, 10 minutes",1.0,31.5,
+busy,5 minutes above 1%,"Full outage, 10 minutes",1.0,1.0,
+busy,Error budget (page),"Full outage, 10 minutes",1.0,1.0,
+busy,Error budget (page or ticket),"Full outage, 10 minutes",1.0,1.0,
+busy,Hourly: 5% and 10 errors,20% fail for 30 minutes,0.98,49.0,
+busy,5 minutes above 1%,20% fail for 30 minutes,1.0,1.0,
+busy,Error budget (page),20% fail for 30 minutes,1.0,5.0,
+busy,Error budget (page or ticket),20% fail for 30 minutes,1.0,5.0,
+busy,Hourly: 5% and 10 errors,3% fail for 3 hours,0.0,,
+busy,5 minutes above 1%,3% fail for 3 hours,1.0,2.0,
+busy,Error budget (page),3% fail for 3 hours,1.0,29.0,
+busy,Error budget (page or ticket),3% fail for 3 hours,1.0,29.0,
+busy,Hourly: 5% and 10 errors,0.5% fail for 2 days,0.0,,
+busy,5 minutes above 1%,0.5% fail for 2 days,1.0,398.5,
+busy,Error budget (page),0.5% fail for 2 days,0.01,,
+busy,Error budget (page or ticket),0.5% fail for 2 days,1.0,693.0,
+quiet,Hourly: 5% and 10 errors,none,,,0.0
+quiet,5 minutes above 1%,none,,,93.7
+quiet,Error budget (page),none,,,0.0
+quiet,Error budget (page or ticket),none,,,0.0
+quiet,Hourly: 5% and 10 errors,"Full outage, 10 minutes",1.0,34.5,
+quiet,5 minutes above 1%,"Full outage, 10 minutes",1.0,1.0,
+quiet,Error budget (page),"Full outage, 10 minutes",1.0,2.0,
+quiet,Error budget (page or ticket),"Full outage, 10 minutes",1.0,2.0,
+quiet,Hourly: 5% and 10 errors,20% fail for 30 minutes,0.87,43.0,
+quiet,5 minutes above 1%,20% fail for 30 minutes,1.0,1.0,
+quiet,Error budget (page),20% fail for 30 minutes,0.96,6.0,
+quiet,Error budget (page or ticket),20% fail for 30 minutes,0.96,6.0,
+quiet,Hourly: 5% and 10 errors,3% fail for 3 hours,0.02,,
+quiet,5 minutes above 1%,3% fail for 3 hours,1.0,4.0,
+quiet,Error budget (page),3% fail for 3 hours,0.95,40.0,
+quiet,Error budget (page or ticket),3% fail for 3 hours,0.95,40.0,
+quiet,Hourly: 5% and 10 errors,0.5% fail for 2 days,0.0,,
+quiet,5 minutes above 1%,0.5% fail for 2 days,1.0,20.0,
+quiet,Error budget (page),0.5% fail for 2 days,0.98,767.5,
+quiet,Error budget (page or ticket),0.5% fail for 2 days,1.0,535.0,
